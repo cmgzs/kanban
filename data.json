@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:58:52.509Z",
+  "updatedAt": "2026-12-13T14:10:27.755Z",
   "count": 143,
   "records": [
     {
@@ -2246,7 +2246,7 @@
   ],
   "version": 1,
   "lastSync": {
-    "at": "2026-12-13T13:58:52.509Z",
+    "at": "2026-12-13T14:10:27.755Z",
     "added": 0,
     "sources": [
       {
@@ -2271,7 +2271,7 @@
         "source": "央视新闻微博",
         "ok": false,
         "count": 0,
-        "error": "HTTP 432"
+        "error": "no records"
       },
       {
         "source": "央视新闻公众号",
