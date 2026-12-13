@@ -3,8 +3,8 @@ name: 每日更新通报数据
 # 每天北京时间 09:00 与 21:00 各更新一次（UTC 时间减去 8 小时）
 on:
   schedule:
-    - cron: '0 1 * * *'
-    - cron: '0 13 * * *'
+- cron: '17 1 * * *'
+- cron: '23 13 * * *'
   # 允许在 Actions 页面手动触发
   workflow_dispatch:
 
